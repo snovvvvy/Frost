@@ -1,3 +1,4 @@
 tests/
 .claude/worktrees/*
 roblox.yml
+.DS_Store
