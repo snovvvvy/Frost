@@ -269,8 +269,8 @@ local Library = {
     ProfileTagline = nil, -- optional string shown under the username in the profile card
     ProfileTaglineColor = nil, -- optional Color3 (or scheme name like "FontColor") for the tagline, defaults to AccentColor
     PlayersOnlineLabel = true, -- set to false to hide the "players online" label above the profile card
-    PlayersOnlineUrl = "https://script-loader-one.vercel.app/api/player/count", -- JSON endpoint returning { "count": number }
-    PlayersOnlineInterval = 3, -- seconds between player count refreshes while the window is open (minimum 3)
+    PlayersOnlineUrl = "https://snowhub.xyz/api/player/count", -- JSON endpoint returning { "count": number }
+    PlayersOnlineInterval = 60, -- seconds between player count refreshes while the window is open (minimum 3)
 
     --// Snow Effect \\--
     SnowEffect = false,
